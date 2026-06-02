@@ -1,0 +1,65 @@
+---
+import Slogan from "../components/Slogan.astro";
+import Title from "../components/Title.astro";
+
+
+---
+
+<div class="base">
+    <div class="container">
+        <img src="images/Main_BG.webp" alt="Main">
+    </div>
+
+    <div class="title-theme">
+        <Title />
+    </div>
+
+    <div class="slogan-theme">
+        <Slogan />
+    </div>
+
+    <div class="desc">
+        <p>IoT solution for indoor herbal plantation and agriculture for your healthy food apolah deskripsi ee ko</p>
+        <img src="/images/Element_Dendro.webp" alt="Dendro">
+    </div>
+</div>
+
+<style>
+    .base {
+        padding: 0 75px;
+        position: relative;
+    }
+
+    .container {
+        /* border: 1px solid black; */
+        border-radius: 25px;
+        height: max-content;
+    }
+
+    .container img {
+        padding: 0;
+        margin: 0;
+        overflow: hidden;
+        width: 100%;
+        border-radius: 25px;
+    }
+
+    .title-theme {
+        position: absolute;
+        top: 50px;
+        right: 130px;
+    }
+
+    .slogan-theme {
+        position: absolute;
+        left: 100px;
+        bottom: 200px;
+    }
+
+    .desc {
+        text-align: center;
+        font-size: 24px;
+        margin: 20px 250px;
+        color: rgb(122, 122, 122);
+    }
+</style>

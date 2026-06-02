@@ -1,0 +1,162 @@
+---
+
+---
+
+<div class="base">
+    <h1>Diagram Block</h1>
+
+    <div class="grid-container">
+        <div class="item item-1" style="grid-area: box-1">
+            <h3>Sensor & Actuator Layer</h3>
+            <div class="item-content">
+                <p>
+                    Using the soil moisture sensor SSR1025 to monitor the plant in real-time. The data collected 
+                    will then be recorded and processed using the ESP8266 module. ESP8266 is capable to act as 
+                    an access point and connect to an access point using its built-in Wi-Fi support.
+                </p>
+            </div>
+            <img src="images/diagram-1.jpg" alt="Diagram" class="item-img" />
+        </div>
+        <div class="item item-2" style="grid-area: box-2">
+            <h3>Networking Layer</h3>
+            <div class="item-content">
+                <p>
+                    The data collected from the sensors and actuators will be transmitted over a secure connection
+                    by using the HTTPS protocol. The data will be sent to the server, which uses the Debian 13 Trixie
+                    to handle the traffic load.
+                </p>
+            </div>
+            <img src="images/diagram-4.jpg" alt="Diagram" class="item-img" />
+        </div>
+        <div class="item item-3" style="grid-area: box-3">
+            <h3>Application Layer</h3>
+            <div class="item-content">
+                <p>
+                    The data gathered and stored is accessible by user through the Flutter mobile application. 
+                </p>
+            </div>
+        </div>
+        <div class="item item-4" style="grid-area: box-4">
+            <h3>Data Processing Layer</h3>
+            <div class="item-content">
+                <p>
+                    The data received by the server will be handled by Node.js and express for the REST API. The data will also
+                    be stored in a MySQL database.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="learn-more">
+        <a href="">Learn More</a>
+    </div>
+</div>
+
+<style>
+    .base {
+        padding: 0 75px;
+        text-align: center;
+        color: rgb(122, 122, 122);
+        margin-bottom: 50px;
+    }
+
+    .grid-container {
+        /* border: 1px solid black; */
+        display: grid;
+        gap: 10px;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: repeat(2, 1fr);
+        grid-template-areas:
+            "box-1 box-2 box-3"
+            "box-1 box-2 box-4";
+    }
+
+    .item {
+        padding: 10px;
+        color: white;
+        border-radius: 10px;
+        transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease, filter 0.3s ease;
+        position: relative;
+        cursor: pointer;
+        overflow: hidden;
+    }
+
+    .item:hover {
+        transform: translateY(-8px) scale(1.02);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        z-index: 10;
+    }
+
+    .item-1 {
+        background-color: #b0dbe1;
+    }
+    .item-1:hover {
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1), 0 0 20px rgba(176, 219, 225, 0.8);
+        filter: brightness(1.05);
+    }
+
+    .item-2 {
+        background-color: #fbf2d0;
+        color: black;
+    }
+    .item-2:hover {
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1), 0 0 20px rgba(251, 242, 208, 0.8);
+        filter: brightness(1.05);
+    }
+
+    .item-3 {
+        background-color: #a1deca;
+    }
+    .item-3:hover {
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1), 0 0 20px rgba(161, 222, 202, 0.8);
+        filter: brightness(1.05);
+    }
+
+    .item-4 {
+        background-color: #ea84a6;
+    }
+    .item-4:hover {
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1), 0 0 20px rgba(234, 132, 166, 0.8);
+        filter: brightness(1.05);
+    }
+
+    .item-content {
+        padding: 10px;
+        /* From https://css.glass */
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 12px;
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        border: 1px solid rgba(255, 255, 255, 0.03);
+    }
+
+    .item-img {
+        width: 300px;
+        margin-top: 10px;
+        border-radius: 10px;
+        transition: transform 0.5s ease;
+    }
+
+    .item:hover .item-img {
+        transform: scale(1.05);
+    }
+
+    .learn-more {
+        margin-top: 30px;
+        text-align: center;
+    }
+
+    .learn-more a {
+        cursor: pointer;
+        background-color: #669a2d;
+        padding: 12px 24px 12px 24px;
+        border-radius: 25px;
+        text-decoration: none;
+        color: white;
+    }
+
+    .learn-more a:hover {
+        background-color: #76a147;
+    }
+</style>

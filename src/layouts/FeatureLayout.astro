@@ -1,0 +1,112 @@
+---
+
+---
+
+<div class="base" id="feature-section">
+    <h1>Features</h1>
+
+    <div class="grid-container">
+        <div class="item">
+            <h3>Soil Monitoring</h3>
+            <div class="item-image">
+                <img src="images/satellite.png" alt="feature-1">
+            </div>
+            <p>Real-time soil monitoring system</p>
+        </div>
+        <div class="item">
+            <h3>Smart Watering</h3>
+            <div class="item-image">
+                <img src="images/plant.png" alt="feature-2">
+            </div>
+            <p>
+                Smart watering automation
+            </p>
+        </div>
+        <div class="item">
+            <h3>Remote Access</h3>
+            <div class="item-image">
+                <img src="images/remote-control.png" alt="feature-3">
+            </div>
+            <p>
+                Easy access
+            </p>
+        </div>
+        <div class="item">
+            <h3>Wireless Support</h3>
+            <div class="item-image">
+                <img src="images/wifi.png" alt="feature-4">
+            </div>
+            <p>
+                Convenient Wi-Fi 6 support
+            </p>
+        </div>
+        <div class="item">
+            <h3>Dashboard</h3>
+            <div class="item-image">
+                <img src="images/dashboard.png" alt="feature-5">
+            </div>
+            <p>
+                Mobile application to track the growth of the plant
+            </p>
+        </div>
+    </div>
+</div>
+
+<style>
+    .base {
+        padding: 0 75px;
+        text-align: center;
+        color: rgb(122, 122, 122);
+        margin-bottom: 50px;
+    }
+
+    .grid-container {
+        /* border: 1px solid black; */
+        display: grid;
+        gap: 10px;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+        grid-template-rows: 1fr;
+    }
+
+    .item {
+        padding: 10px;
+        color: white;
+        border-radius: 10px;
+        transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease, filter 0.3s ease;
+        position: relative;
+        cursor: pointer;
+        overflow: hidden;
+        background-color: #669a2d;
+    }
+
+    .item-image {
+        width: 150px;
+        aspect-ratio: 1 / 1;
+        margin: 0 auto 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+        /* From https://css.glass */
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 50%;
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        border: 1px solid rgba(255, 255, 255, 0.03);
+    }
+
+    .item-image img {
+        width: 50%;
+    }
+
+    .item p {
+        padding: 0 10px;
+    }
+
+    .item:hover {
+        transform: translateY(-8px) scale(1.02);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        z-index: 10;
+    }
+</style>
